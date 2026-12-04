@@ -361,6 +361,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Zapier](https://zapier.com/mcp) - Connect agents to thousands of apps for actions and triggers. `remote` `official`
 - [Taskade](https://github.com/taskade/mcp) - Manage Taskade tasks, projects, and workspaces. `TS` `local/remote` `official`
 - [Webflow](https://github.com/webflow/mcp-server) - Design, structure, and manage Webflow sites via the Data API. `TS` `local/remote` `official`
+- [MimikFlow](https://mimikflow.com/features/mcp) - Work sales leads from buying signals and follow up across LinkedIn, email, WhatsApp and phone until meetings are booked. `remote` `official`
 
 ## Finance and payments
 
