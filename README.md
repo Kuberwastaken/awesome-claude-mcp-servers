@@ -259,6 +259,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [NocoDB](https://github.com/edwinbernadus/nocodb-mcp-server) - Read and write NocoDB database records. `JS` `local`
 - [Elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) - Natural-language search over Elasticsearch data. `TS` `local` `official`
 - [Tinybird](https://github.com/tinybirdco/mcp-tinybird) - Query the Tinybird serverless ClickHouse analytics platform. `Py` `local` `official`
+- [Fivetran](https://fivetran.com/docs/mcp-server) - Create, monitor, and manage data pipelines; hosted remote server with per-user OAuth, included with all Fivetran accounts. `remote` `official`
 
 ## Knowledge and memory
 
@@ -304,6 +305,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Netlify](https://github.com/netlify/netlify-mcp) - Create, build, deploy, and manage Netlify sites. `TS` `local` `official`
 - [Nomad](https://github.com/kocierik/mcp-nomad) - Manage HashiCorp Nomad jobs and clusters. `Go` `local`
 - [Hetzner Cloud](https://github.com/dkruyt/mcp-hetzner) - Interact with the Hetzner Cloud API. `TS` `local`
+- [SiteGround](https://www.siteground.com/blog/siteground-mcp) - Deploy and manage Node.js apps on SiteGround hosting: launch, update, debug, and roll back from chat; included with a SiteGround account. `remote` `official`
 
 ## Monitoring and observability
 
