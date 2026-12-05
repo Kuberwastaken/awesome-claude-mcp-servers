@@ -303,6 +303,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Docker](https://github.com/QuantGeekDev/docker-mcp) - Manage containers and Compose stacks. `Py` `local`
 - [Heroku](https://github.com/heroku/heroku-mcp-server) - Manage Heroku apps, Postgres, and add-ons. `TS` `local` `official`
 - [Netlify](https://github.com/netlify/netlify-mcp) - Create, build, deploy, and manage Netlify sites. `TS` `local` `official`
+- [AgentStack](https://agentstack.tech/mcp-docs) - Remote MCP backend for hosting, project data, auth, payments, and CRM. `Py` `remote` `official`
 - [Nomad](https://github.com/kocierik/mcp-nomad) - Manage HashiCorp Nomad jobs and clusters. `Go` `local`
 - [Hetzner Cloud](https://github.com/dkruyt/mcp-hetzner) - Interact with the Hetzner Cloud API. `TS` `local`
 - [SiteGround](https://www.siteground.com/blog/siteground-mcp) - Deploy and manage Node.js apps on SiteGround hosting: launch, update, debug, and roll back from chat; included with a SiteGround account. `remote` `official`
