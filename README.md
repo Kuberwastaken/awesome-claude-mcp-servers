@@ -285,6 +285,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Google Drive](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/gdrive) - File access and search for Google Drive. `TS` `local` `archived`
 - [Microsoft 365](https://github.com/softeria/ms-365-mcp-server) - Access Microsoft 365 files, mail, and calendar via Graph API. `TS` `local`
 - [Box](https://github.com/hmk/box-mcp-server) - Search and read files in Box. `JS` `local`
+- [zas-agent](https://github.com/soke1556/zas-agent) - Lets a coding agent send screenshots, logs, and files to your phone through encrypted, self-deleting Zas channels. `TS` `local` `official`
 - [Pandoc](https://github.com/vivekVells/mcp-pandoc) - Convert documents between Markdown, HTML, PDF, and docx. `Py` `local`
 - [Unstructured](https://github.com/Unstructured-IO/UNS-MCP) - Build document parsing and ingestion workflows. `Py` `local/remote` `official`
 - [Cloudinary](https://github.com/cloudinary/mcp-servers) - Upload, transform, analyze, and organize media assets. `TS` `local/remote` `official`
