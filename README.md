@@ -198,7 +198,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Soloknuckle](https://github.com/z99wE/soloknuckle) - Scan AI agent changes for secrets and dangerous commands before they ship. `TS` `local`
 - [Serena](https://github.com/oraios/serena) - Symbol-level code retrieval and editing powered by language servers. `Py` `local`
 - [Context7](https://github.com/upstash/context7) - Inject up-to-date, version-specific library documentation into prompts. `TS` `local/remote` `official`
-- [ContextStream](https://github.com/contextstream/mcp-server) - Shared project context for AI coding agents with code search plus decisions, lessons, and plans. `Rust` `remote` `official`
+- [ContextStream](https://github.com/contextstream/mcp-server) - Shared project context for AI coding agents with code search plus decisions, lessons, and plans; free account with monthly credits. `Rust` `remote` `official`
 - [Desktop Commander](https://github.com/wonderwhy-er/DesktopCommanderMCP) - Terminal control and diff-based file edits across your machine. `TS` `local`
 - [GitLab Duo](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/) - Built-in GitLab endpoint for projects, issues, merge requests, and pipelines. `Ruby` `remote` `official`
 - [E2B](https://github.com/e2b-dev/mcp-server) - Run LLM-generated code in secure cloud sandboxes. `TS` `local/remote` `official`
@@ -406,7 +406,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [IPLocate](https://github.com/iplocate/mcp-server-iplocate) - IP geolocation, network info, and proxy detection. `TS` `local` `official`
 - [AccuWeather](https://github.com/TimLukaHorstmann/mcp-weather) - Weather forecasts via the AccuWeather API. `TS` `local`
 - [Globalping](https://github.com/jsdelivr/globalping-mcp-server) - Run ping, traceroute, and DNS probes from global locations. `TS` `local` `official`
-- [No Stairs Please](https://nostairsplease.com/mcp) - Search 4,300+ under-400-capacity North American live music venues, room capacities, booking contacts, and tour routing. `TS` `remote` `official`
+- [No Stairs Please](https://nostairsplease.com/mcp) - Search 4,300+ under-400-capacity North American live music venues, room capacities, and tour routing; booking contacts and payout terms need a free account or All Access pass. `TS` `remote` `official`
 
 ## Media and entertainment
 
