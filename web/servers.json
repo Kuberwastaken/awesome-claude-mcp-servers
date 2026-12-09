@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 204,
+  "count": 205,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1942,6 +1942,18 @@
       ],
       "runs": "local",
       "source": "community"
+    },
+    {
+      "id": "equibles",
+      "name": "Equibles",
+      "url": "https://equibles.com/docs/mcp",
+      "description": "Company filings, fundamentals, earnings call transcripts, institutional holdings, insider trades, and options data; free tier of 100 requests a day with paid plans for more.",
+      "category": "Finance and payments",
+      "languages": [
+        "C#"
+      ],
+      "runs": "remote",
+      "source": "official"
     },
     {
       "id": "alpaca",
