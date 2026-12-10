@@ -372,6 +372,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [PayPal](https://github.com/paypal/agent-toolkit) - Handle invoices, payments, disputes, and subscriptions. `TS` `local/remote` `official`
 - [Xero](https://github.com/XeroAPI/xero-mcp-server) - Manage invoices, contacts, and accounting data. `TS` `local` `official`
 - [Chargebee](https://github.com/chargebee/agentkit) - Connect agents to the Chargebee subscription-billing platform. `TS` `local` `official`
+- [IMBA Wallet](https://github.com/IMBAwallet/agent-mcp) - Issue virtual Visa/Mastercard cards, travel eSIMs for 150+ countries, and 20,000+ gift cards via keyless docs or Ed25519 prepaid spend endpoints. `TS` `local/remote` `official`
 - [CoinGecko](https://github.com/coingecko/coingecko-typescript) - Crypto price and market data across coins and exchanges. `TS` `local/remote` `official`
 - [Financial Datasets](https://github.com/financial-datasets/mcp-server) - Stock-market and fundamentals data built for agents. `Py` `local`
 - [Equibles](https://equibles.com/docs/mcp) - Company filings, fundamentals, earnings call transcripts, institutional holdings, insider trades, and options data; free tier of 100 requests a day with paid plans for more. `C#` `remote` `official`
