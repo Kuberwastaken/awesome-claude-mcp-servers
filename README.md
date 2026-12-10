@@ -397,6 +397,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Hugging Face](https://github.com/huggingface/hf-mcp-server) - Access Hugging Face models, datasets, and Spaces. `TS` `local/remote` `official`
 - [Hugging Face Spaces](https://github.com/evalstate/mcp-hfspace) - Use Hugging Face Spaces for image, audio, and text models. `TS` `local`
 - [Google Analytics](https://github.com/googleanalytics/google-analytics-mcp) - Query GA4 analytics data. `Py` `local` `official`
+- [CorpusIQ](https://github.com/CorpusIQ/corpusiq-docs) - Ask one question across a company's billing, CRM and analytics systems and get an answer with every figure cited. `Py` `remote` `official`
 - [Vectorize](https://github.com/vectorize-io/vectorize-mcp-server) - Retrieval, deep research, and Markdown extraction over Vectorize. `JS` `local/remote` `official`
 - [ZenML](https://github.com/zenml-io/mcp-zenml) - Query MLOps and LLMOps pipelines in ZenML. `Py` `local` `official`
 - [Chronulus AI](https://github.com/ChronulusAI/chronulus-mcp) - Multimodal forecasting and prediction across arbitrary inputs. `Py` `local`
