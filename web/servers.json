@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 205,
+  "count": 207,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1054,6 +1054,18 @@
       "source": "official"
     },
     {
+      "id": "clickhouse-loom",
+      "name": "ClickHouse Loom",
+      "url": "https://github.com/ClickHouse/loom",
+      "description": "Self-hosted code index and agent memory shared by several agents, with saved lessons linked to the definitions they name and flagged when that code changes.",
+      "category": "Knowledge and memory",
+      "languages": [
+        "Py"
+      ],
+      "runs": "local/remote",
+      "source": "official"
+    },
+    {
       "id": "filesystem",
       "name": "Filesystem",
       "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
@@ -1775,6 +1787,18 @@
         "TS"
       ],
       "runs": "local/remote",
+      "source": "official"
+    },
+    {
+      "id": "revenue-scout",
+      "name": "Revenue Scout",
+      "url": "https://revenuescout.ai/product/agents",
+      "description": "Review prospecting campaigns, saved leads, and their source evidence from a connected Revenue Scout account; new searches spend credits after a free $30 trial.",
+      "category": "Productivity and project management",
+      "languages": [
+        "TS"
+      ],
+      "runs": "remote",
       "source": "official"
     },
     {
