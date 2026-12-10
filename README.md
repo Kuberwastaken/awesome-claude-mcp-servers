@@ -436,6 +436,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Congress](https://github.com/amurshak/congressMCP) - Query US legislative data from Congress.gov. `Py` `local`
 - [eSignatures](https://github.com/esignaturescom/mcp-server-esignatures) - Draft, review, and send contracts and templates. `Py` `local` `official`
 - [ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server) - Look up product pricing by barcode, ASIN, or URL. `TS` `local` `official`
+- [ZeroAi](https://github.com/shaodianzuo-code/zeroai-mcp) - Search the ZeroAi AI membership and CDK store, check stock, and get purchase links without placing orders. `TS` `local`
 
 ## Related lists
 
