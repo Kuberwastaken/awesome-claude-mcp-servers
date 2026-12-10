@@ -382,6 +382,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 
 - [Figma Dev Mode](https://developers.figma.com/docs/figma-mcp-server/) - Provide design context and canvas access from Figma files. `local/remote` `official`
 - [Figma Context](https://github.com/GLips/Figma-Context-MCP) - Feed Figma layout and styling data to coding agents. `TS` `local`
+- [Kite](https://kite.new) - Create and edit frames, text, components and auto layout in a shared Kite design file. `remote` `official`
 - [Blender](https://github.com/ahujasid/mcp-for-blender) - Control Blender for 3D modeling and scene creation. `Py` `local`
 - [AntV Chart](https://github.com/antvis/mcp-server-chart) - Generate charts with the AntV visualization library. `TS` `local` `official`
 - [ECharts](https://github.com/hustcc/mcp-echarts) - Generate charts with Apache ECharts. `TS` `local`
