@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 207,
+  "count": 208,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1798,6 +1798,16 @@
       "languages": [
         "TS"
       ],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "klarr",
+      "name": "Klarr",
+      "url": "https://www.klarr.net/en",
+      "description": "Lets independent restaurant owners manage bookings, customers, menus and opening hours from an AI assistant; paid plans from EUR 29 a month after a free trial.",
+      "category": "Productivity and project management",
+      "languages": [],
       "runs": "remote",
       "source": "official"
     },
