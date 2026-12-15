@@ -341,7 +341,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 
 - [Slack](https://github.com/korotovsky/slack-mcp-server) - Access Slack workspaces over stdio, SSE, and HTTP with smart history. `Go` `local/remote`
 - [WhatsApp](https://github.com/lharries/whatsapp-mcp) - Search, read, and send personal WhatsApp messages and media. `Go` `local`
-- [WA MCP](https://github.com/tsahospital-beep/wa-mcp) - Search WhatsApp messages and voice transcripts through a linked Go bridge. `Py` `local/remote`
+- [WA MCP](https://github.com/tsahospital-beep/wa-mcp) - Search, read and send WhatsApp messages and voice-note transcripts through a local Go bridge you link to your phone. `Py` `local`
 - [Gmail](https://github.com/GongRzhe/Gmail-MCP-Server) - Send, search, and manage Gmail with automatic OAuth. `TS` `local`
 - [Telegram](https://github.com/chaindead/telegram-mcp) - Manage Telegram dialogs, messages, and drafts over MTProto. `Go` `local`
 - [Twilio](https://github.com/twilio-labs/mcp) - Send messages and manage phone numbers via Twilio APIs. `TS` `local` `official`
@@ -438,7 +438,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Home Assistant](https://github.com/voska/hass-mcp) - Control smart-home devices through Home Assistant. `Py` `local`
 - [Coreflux MQTT](https://github.com/CorefluxCommunity/Coreflux-MQTT-MCP-Server) - MQTT automation hub for interacting with IoT devices. `C#` `local`
 - [Congress](https://github.com/amurshak/congressMCP) - Query US legislative data from Congress.gov. `Py` `local`
-- [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) - Read German public tenders and available evidence for your SovSales Radar profile via hosted Streamable HTTP with OAuth 2.1. `remote` `official`
+- [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) - Read German public tenders and available evidence for your SovSales Radar profile via hosted Streamable HTTP with OAuth 2.1; free 30-day trial, then EUR 29.99 a month including VAT. `remote` `official`
 - [eSignatures](https://github.com/esignaturescom/mcp-server-esignatures) - Draft, review, and send contracts and templates. `Py` `local` `official`
 - [ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server) - Look up product pricing by barcode, ASIN, or URL. `TS` `local` `official`
 

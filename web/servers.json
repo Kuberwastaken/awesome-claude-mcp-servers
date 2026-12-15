@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 208,
+  "count": 210,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1628,6 +1628,18 @@
       "source": "community"
     },
     {
+      "id": "wa-mcp",
+      "name": "WA MCP",
+      "url": "https://github.com/tsahospital-beep/wa-mcp",
+      "description": "Search, read and send WhatsApp messages and voice-note transcripts through a local Go bridge you link to your phone.",
+      "category": "Communication",
+      "languages": [
+        "Py"
+      ],
+      "runs": "local",
+      "source": "community"
+    },
+    {
       "id": "gmail",
       "name": "Gmail",
       "url": "https://github.com/GongRzhe/Gmail-MCP-Server",
@@ -2478,6 +2490,16 @@
       ],
       "runs": "local",
       "source": "community"
+    },
+    {
+      "id": "sovsales-radar",
+      "name": "SovSales Radar",
+      "url": "https://sovereignsalesswarm.de/verbinden/",
+      "description": "Read German public tenders and available evidence for your SovSales Radar profile via hosted Streamable HTTP with OAuth 2.1; free 30-day trial, then EUR 29.99 a month including VAT.",
+      "category": "Everything else",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
     },
     {
       "id": "esignatures",
