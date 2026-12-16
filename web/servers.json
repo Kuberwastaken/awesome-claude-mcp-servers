@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 210,
+  "count": 211,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1997,6 +1997,18 @@
       "category": "Finance and payments",
       "languages": [
         "C#"
+      ],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "tucope",
+      "name": "Tucope",
+      "url": "https://www.tucope.com/claude",
+      "description": "Personal and shared money: log expenses and income, split bills with friends, track debts, budgets and card statement imports; free plan with a daily allowance of changes, Pro is unlimited.",
+      "category": "Finance and payments",
+      "languages": [
+        "TS"
       ],
       "runs": "remote",
       "source": "official"
