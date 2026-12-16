@@ -350,6 +350,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - Interact with the Mailgun email API for sending and analytics. `TS` `local` `official`
 - [Bluesky](https://github.com/laulauland/bluesky-context-server) - Query and search Bluesky feeds and posts over the AT Protocol. `TS` `local`
 - [Intercom](https://github.com/intercom/intercom-mcp-server) - Search Intercom conversations and contacts. `TS` `remote` `official`
+- [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp) - Send physical USPS First-Class letters, Handwritten Letters with Forever stamps, Certified Mail with Electronic Return Receipt, photo postcards, and EDDM drops via zero-API-key Streamable HTTP or stdio with Stripe Checkout or Base USDC x402 payment. `JS` `local/remote` `official`
 
 ## Productivity and project management
 
