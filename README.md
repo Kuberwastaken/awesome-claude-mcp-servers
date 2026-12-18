@@ -335,6 +335,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [IDA Pro](https://github.com/mrexodia/ida-pro-mcp) - Automate reverse engineering with IDA Pro. `Py` `local`
 - [Shodan](https://github.com/w0h1v/mcp-shodan) - Query Shodan network intelligence with structured output. `Py` `local`
 - [VirusTotal](https://github.com/w0h1v/mcp-virustotal) - Analyze files and URLs via the VirusTotal API. `Py` `local`
+- [Scavenger Security Labs](https://api.leanupjs.org/docs) - Audit npm and PyPI supply chains, URL safety, DNS and RDAP records, MCP endpoints, wallets, and EVM or Solana token contracts via Streamable HTTP and x402 Base USDC. `Py` `remote` `official`
 - [1Password](https://github.com/goodwokdev/op-mcp) - Access the 1Password CLI to manage secrets and vaults. `Rust` `local`
 
 ## Communication
