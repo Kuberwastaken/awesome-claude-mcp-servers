@@ -420,6 +420,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [YouTube](https://github.com/anaisbetts/mcp-youtube) - Download YouTube subtitles and transcripts for analysis. `TS` `local`
 - [Spotify](https://github.com/varunneal/spotify-mcp) - Control playback and manage tracks, albums, and playlists. `Py` `local`
 - [VideoDB](https://github.com/video-db/agent-toolkit) - Edit video, run semantic search, and transcribe. `Py` `local/remote` `official`
+- [Magic Hour](https://github.com/magichourhq/magic-hour-mcp) - Generate and edit video, images, and audio via the Magic Hour API. `Py` `remote` `official`
 - [Godot](https://github.com/Coding-Solo/godot-mcp) - Launch, run, and debug the Godot game engine. `TS` `local`
 - [Unity](https://github.com/CoderGamester/mcp-unity) - Control and interact with the Unity editor. `C#` `local`
 - [OP.GG](https://github.com/opgginc/opgg-mcp) - Real-time gaming stats across popular titles. `TS` `local/remote` `official`
