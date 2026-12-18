@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 211,
+  "count": 212,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2345,6 +2345,18 @@
         "Py"
       ],
       "runs": "local/remote",
+      "source": "official"
+    },
+    {
+      "id": "magic-hour",
+      "name": "Magic Hour",
+      "url": "https://github.com/magichourhq/magic-hour-mcp",
+      "description": "Generate and edit video, images, and audio via the Magic Hour API; generations spend credits, with paid plans from USD 19 a month.",
+      "category": "Media and entertainment",
+      "languages": [
+        "Py"
+      ],
+      "runs": "remote",
       "source": "official"
     },
     {
