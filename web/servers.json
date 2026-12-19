@@ -878,13 +878,11 @@
     {
       "id": "tinybird",
       "name": "Tinybird",
-      "url": "https://github.com/tinybirdco/mcp-tinybird",
-      "description": "Query the Tinybird serverless ClickHouse analytics platform.",
+      "url": "https://www.tinybird.co/docs/forward/query-data/mcp",
+      "description": "Query the Tinybird serverless ClickHouse analytics platform and its published API Endpoints; needs a Tinybird account and token.",
       "category": "Databases and data warehouses",
-      "languages": [
-        "Py"
-      ],
-      "runs": "local",
+      "languages": [],
+      "runs": "remote",
       "source": "official"
     },
     {

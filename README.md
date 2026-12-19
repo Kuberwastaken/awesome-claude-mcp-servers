@@ -260,7 +260,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Airtable](https://github.com/domdomegg/airtable-mcp-server) - Read and write Airtable base records with schema inspection. `TS` `local`
 - [NocoDB](https://github.com/edwinbernadus/nocodb-mcp-server) - Read and write NocoDB database records. `JS` `local`
 - [Elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) - Natural-language search over Elasticsearch data. `TS` `local` `official`
-- [Tinybird](https://github.com/tinybirdco/mcp-tinybird) - Query the Tinybird serverless ClickHouse analytics platform. `Py` `local` `official`
+- [Tinybird](https://www.tinybird.co/docs/forward/query-data/mcp) - Query the Tinybird serverless ClickHouse analytics platform and its published API Endpoints; needs a Tinybird account and token. `remote` `official`
 - [Fivetran](https://fivetran.com/docs/mcp-server) - Create, monitor, and manage data pipelines; hosted remote server with per-user OAuth, included with all Fivetran accounts. `remote` `official`
 
 ## Knowledge and memory
