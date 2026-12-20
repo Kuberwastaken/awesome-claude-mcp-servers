@@ -350,6 +350,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - Interact with the Mailgun email API for sending and analytics. `TS` `local` `official`
 - [Bluesky](https://github.com/laulauland/bluesky-context-server) - Query and search Bluesky feeds and posts over the AT Protocol. `TS` `local`
 - [Intercom](https://github.com/intercom/intercom-mcp-server) - Search Intercom conversations and contacts. `TS` `remote` `official`
+- [LinkedCamp MCP](https://docs.linkedcamp.com/mcp/overview) - Run LinkedIn and email outreach, including campaigns, sequences, leads, the unified inbox and analytics. `remote` `official`
 
 ## Productivity and project management
 
