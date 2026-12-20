@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 213,
+  "count": 215,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1061,6 +1061,16 @@
         "Py"
       ],
       "runs": "local/remote",
+      "source": "official"
+    },
+    {
+      "id": "remynd",
+      "name": "ReMynd",
+      "url": "https://remyndai.com",
+      "description": "Desktop app that gives a Mac or Windows machine a searchable memory of what you have seen, capturing the active window and transcribing audio on-device, with MCP access on the free plan.",
+      "category": "Knowledge and memory",
+      "languages": [],
+      "runs": "local",
       "source": "official"
     },
     {
@@ -2222,6 +2232,16 @@
       ],
       "runs": "local",
       "source": "community"
+    },
+    {
+      "id": "asoapi",
+      "name": "ASOAPI",
+      "url": "https://asoapi.dev/mcp",
+      "description": "Query App Store and Google Play top grossing and breakout charts, 1-star review pain points, and keyword intelligence across 8+ markets; works with or without an API key, with 100 free credits then packs from USD 12.",
+      "category": "AI, data and analytics",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
     },
     {
       "id": "google-maps",

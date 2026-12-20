@@ -279,7 +279,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Logseq](https://github.com/apw124/logseq-mcp) - Interact with a Logseq knowledge graph. `Py` `local`
 - [Graphlit](https://github.com/graphlit/graphlit-mcp-server) - Ingest Slack, Gmail, and web content into a searchable knowledge base. `TS` `local/remote` `official`
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted code index and agent memory shared by several agents, with saved lessons linked to the definitions they name and flagged when that code changes. `Py` `local/remote` `official`
-- [ReMynd](https://remyndai.com) - Mac과 AI 에이전트에 로컬 포토그래픽 메모리를 제공하는 macOS 데스크톱 앱. 활성 창 캡처와 Mac 로컬 음성 전사를 지원하며 기본적으로 사용자 컴퓨터에 저장됩니다.
+- [ReMynd](https://remyndai.com) - Desktop app that gives a Mac or Windows machine a searchable memory of what you have seen, capturing the active window and transcribing audio on-device, with MCP access on the free plan. `local` `official`
 
 ## Files and document handling
 
@@ -405,7 +405,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Vectorize](https://github.com/vectorize-io/vectorize-mcp-server) - Retrieval, deep research, and Markdown extraction over Vectorize. `JS` `local/remote` `official`
 - [ZenML](https://github.com/zenml-io/mcp-zenml) - Query MLOps and LLMOps pipelines in ZenML. `Py` `local` `official`
 - [Chronulus AI](https://github.com/ChronulusAI/chronulus-mcp) - Multimodal forecasting and prediction across arbitrary inputs. `Py` `local`
-- [ASOAPI](https://asoapi.dev/mcp) - Query App Store and Google Play top grossing and breakout charts, 1-star review pain points, and keyword intelligence across 8+ markets; works with or without an API key. `remote` `official`
+- [ASOAPI](https://asoapi.dev/mcp) - Query App Store and Google Play top grossing and breakout charts, 1-star review pain points, and keyword intelligence across 8+ markets; works with or without an API key, with 100 free credits then packs from USD 12. `remote` `official`
 
 ## Maps and location
 
