@@ -350,7 +350,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - Interact with the Mailgun email API for sending and analytics. `TS` `local` `official`
 - [Bluesky](https://github.com/laulauland/bluesky-context-server) - Query and search Bluesky feeds and posts over the AT Protocol. `TS` `local`
 - [Intercom](https://github.com/intercom/intercom-mcp-server) - Search Intercom conversations and contacts. `TS` `remote` `official`
-- [Peeve](https://docs.peeve.ai/mcp/overview) - Work in Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, to answer hand-offs, look up customers and manage your team. `remote` `official`
+- [Peeve](https://docs.peeve.ai/mcp/overview) - Work in Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, to read the inbox, reply to customers, hand off, and decide Stripe refunds; MCP access is included on paid plans and the trial. `remote` `official`
 
 ## Productivity and project management
 

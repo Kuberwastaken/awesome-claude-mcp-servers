@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 212,
+  "count": 213,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1730,6 +1730,16 @@
       "languages": [
         "TS"
       ],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "peeve",
+      "name": "Peeve",
+      "url": "https://docs.peeve.ai/mcp/overview",
+      "description": "Work in Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, to read the inbox, reply to customers, hand off, and decide Stripe refunds; MCP access is included on paid plans and the trial.",
+      "category": "Communication",
+      "languages": [],
       "runs": "remote",
       "source": "official"
     },
