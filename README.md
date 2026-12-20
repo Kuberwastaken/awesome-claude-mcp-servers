@@ -261,7 +261,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [NocoDB](https://github.com/edwinbernadus/nocodb-mcp-server) - Read and write NocoDB database records. `JS` `local`
 - [Elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) - Natural-language search over Elasticsearch data. `TS` `local` `official`
 - [Tinybird](https://www.tinybird.co/docs/forward/query-data/mcp) - Query the Tinybird serverless ClickHouse analytics platform and its published API Endpoints; needs a Tinybird account and token. `remote` `official`
-- [Fivetran](https://fivetran.com/docs/mcp-server) - Create, monitor, and manage data pipelines; hosted remote server with per-user OAuth, included with all Fivetran accounts. `remote` `official`
+- [Fivetran](https://fivetran.com/docs/mcp-server) - Create, monitor, and manage data pipelines; hosted remote server with per-user OAuth, included with all Fivetran accounts, which bill per connector from about USD 15 a month. `remote` `official`
 
 ## Knowledge and memory
 
@@ -310,7 +310,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Netlify](https://github.com/netlify/netlify-mcp) - Create, build, deploy, and manage Netlify sites. `TS` `local` `official`
 - [Nomad](https://github.com/kocierik/mcp-nomad) - Manage HashiCorp Nomad jobs and clusters. `Go` `local`
 - [Hetzner Cloud](https://github.com/dkruyt/mcp-hetzner) - Interact with the Hetzner Cloud API. `TS` `local`
-- [SiteGround](https://www.siteground.com/blog/siteground-mcp) - Deploy and manage Node.js apps on SiteGround hosting: launch, update, debug, and roll back from chat; included with a SiteGround account. `remote` `official`
+- [SiteGround](https://www.siteground.com/blog/siteground-mcp) - Deploy and manage Node.js apps on SiteGround hosting: launch, update, debug, and roll back from chat; included with a SiteGround hosting plan, which renews from USD 17.99 a month. `remote` `official`
 
 ## Monitoring and observability
 
@@ -349,8 +349,8 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Resend](https://github.com/Hawstein/resend-mcp) - Compose and send email through the Resend API. `TS` `local`
 - [Mailgun](https://github.com/mailgun/mailgun-mcp-server) - Interact with the Mailgun email API for sending and analytics. `TS` `local` `official`
 - [Bluesky](https://github.com/laulauland/bluesky-context-server) - Query and search Bluesky feeds and posts over the AT Protocol. `TS` `local`
-- [Intercom](https://github.com/intercom/intercom-mcp-server) - Search Intercom conversations and contacts. `TS` `remote` `official`
-- [Peeve](https://docs.peeve.ai/mcp/overview) - Work in Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, to read the inbox, reply to customers, hand off, and decide Stripe refunds; MCP access is included on paid plans and the trial. `remote` `official`
+- [Intercom](https://github.com/intercom/intercom-mcp-server) - Search Intercom conversations and contacts; needs an Intercom seat from USD 29 a seat a month. `TS` `remote` `official`
+- [Peeve](https://docs.peeve.ai/mcp/overview) - Work in Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, to read the inbox, reply to customers, hand off, and decide Stripe refunds; MCP access is included on paid plans from USD 40 a month and the 14-day trial. `remote` `official`
 
 ## Productivity and project management
 
