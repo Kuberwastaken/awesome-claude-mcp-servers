@@ -1244,8 +1244,8 @@
     {
       "id": "dc-hub",
       "name": "DC Hub",
-      "url": "https://github.com/azmartone67/dchub-mcp-server",
-      "description": "Live data layer for data-center site selection; Data Center Power Index (DCPI) across 300+ markets. Remote at https://dchub.cloud/mcp (free to start).",
+      "url": "https://gitlab.com/azmartone671/dchub-mcp-server",
+      "description": "Live data-center, power, grid, interconnection-queue and fiber intelligence for site selection, including a daily Data Center Power Index (DCPI); free plan with daily limits, credit packs from USD 5.",
       "category": "Cloud, infrastructure and devops",
       "languages": [
         "TS"
