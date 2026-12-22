@@ -395,6 +395,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Mermaid](https://github.com/hustcc/mcp-mermaid) - Generate Mermaid diagrams dynamically. `TS` `local`
 - [shadcn/ui](https://github.com/heilgar/shadcn-ui-mcp-server) - Browse and install shadcn/ui components. `TS` `local`
 - [SlideSpeak](https://github.com/SlideSpeak/slidespeak-mcp) - Create presentations and PowerPoint decks with AI. `Py` `local`
+- [Cape](https://cape.so) - Visual canvas for agents + humans to design together; written in Rust
 
 ## AI, data and analytics
 
