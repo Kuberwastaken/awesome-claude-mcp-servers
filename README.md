@@ -421,6 +421,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 
 - [ElevenLabs](https://github.com/elevenlabs/elevenlabs-mcp) - Text-to-speech, voice cloning, and audio processing. `Py` `local/remote` `official`
 - [YouTube](https://github.com/anaisbetts/mcp-youtube) - Download YouTube subtitles and transcripts for analysis. `TS` `local`
+- [AlphaOSINT YouTube Transcripts](https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts) - Fetches timestamped transcripts and metadata for YouTube videos and Shorts from a hosted Apify endpoint. `Py` `remote`
 - [Spotify](https://github.com/varunneal/spotify-mcp) - Control playback and manage tracks, albums, and playlists. `Py` `local`
 - [VideoDB](https://github.com/video-db/agent-toolkit) - Edit video, run semantic search, and transcribe. `Py` `local/remote` `official`
 - [Magic Hour](https://github.com/magichourhq/magic-hour-mcp) - Generate and edit video, images, and audio via the Magic Hour API; generations spend credits, with paid plans from USD 19 a month. `Py` `remote` `official`
