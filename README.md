@@ -384,6 +384,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Tucope](https://www.tucope.com/claude) - Personal and shared money: log expenses and income, split bills with friends, track debts, budgets and card statement imports; free plan with a daily allowance of changes, Pro is unlimited. `TS` `remote` `official`
 - [Alpaca](https://github.com/cesarvarela/alpaca-mcp) - Trade stocks and crypto through Alpaca APIs. `Py` `local`
 - [CoinCap](https://github.com/QuantGeekDev/coincap-mcp) - Real-time cryptocurrency market data, no API key. `TS` `local`
+- [Pathmint](https://pathmint.edge.report) - Checks an x402 endpoint and its seller before an agent pays, including whether it is live, whether the price matches its listing, and its payment history. `TS` `remote`
 
 ## Design and creative
 
