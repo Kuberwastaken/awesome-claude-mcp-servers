@@ -240,6 +240,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Bright Data](https://github.com/brightdata/brightdata-mcp) - Web unlocker, SERP, and scraping toolkit. `JS` `local/remote` `official`
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open-source, LLM-friendly crawler with a built-in MCP endpoint. `Py` `local`
 - [Oxylabs](https://github.com/oxylabs/oxylabs-mcp) - Scraping API with dynamic rendering and geo-targeting. `Py` `local/remote` `official`
+- [AI Fusion One](https://github.com/aifusionone/aifusionone-mcp) - Query 100+ open government, research, weather, finance, and reference data sources through a hosted Streamable HTTP endpoint (`https://theaiworldnetwork.com/mcp`) with free daily calls and prepaid credits. `remote` `official`
 
 ## Databases and data warehouses
 
