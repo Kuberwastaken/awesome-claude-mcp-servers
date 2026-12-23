@@ -384,6 +384,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Tucope](https://www.tucope.com/claude) - Personal and shared money: log expenses and income, split bills with friends, track debts, budgets and card statement imports; free plan with a daily allowance of changes, Pro is unlimited. `TS` `remote` `official`
 - [Alpaca](https://github.com/cesarvarela/alpaca-mcp) - Trade stocks and crypto through Alpaca APIs. `Py` `local`
 - [CoinCap](https://github.com/QuantGeekDev/coincap-mcp) - Real-time cryptocurrency market data, no API key. `TS` `local`
+- - [Mooncatcher Wire](https://github.com/TEA-Core/mooncatcherwire-mcp) - Live crypto news ranked by market impact, with search, topic pages, and a daily AI digest, no API key. `remote` `official`
 
 ## Design and creative
 
