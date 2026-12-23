@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 217,
+  "count": 218,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2054,6 +2054,16 @@
       ],
       "runs": "local",
       "source": "community"
+    },
+    {
+      "id": "mooncatcher-wire",
+      "name": "Mooncatcher Wire",
+      "url": "https://www.mooncatcherwire.com/agents/",
+      "description": "Free crypto news wire ranked by market impact, with search, topic pages, a daily AI digest, and beta Bitcoin signals that give direction and confidence only.",
+      "category": "Finance and payments",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
     },
     {
       "id": "figma-dev-mode",
