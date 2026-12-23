@@ -371,6 +371,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Zapier](https://zapier.com/mcp) - Connect agents to thousands of apps for actions and triggers. `remote` `official`
 - [Taskade](https://github.com/taskade/mcp) - Manage Taskade tasks, projects, and workspaces. `TS` `local/remote` `official`
 - [Webflow](https://github.com/webflow/mcp-server) - Design, structure, and manage Webflow sites via the Data API. `TS` `local/remote` `official`
+- [Autotouch AI](https://github.com/Autotouch-AI/autotouch-mcp) - Official remote MCP server (`https://app.autotouch.ai/api/connected-apps/mcp`, OAuth 2.0) for B2B sales Research Tables, 5-provider verified email & mobile enrichment, multichannel sequences (email, LinkedIn, 6-line parallel & power dialer), Unified Inbox, and 2-way Attio & HubSpot sync ([autotouch.ai](https://www.autotouch.ai)). `remote` `official`
 
 ## Finance and payments
 
