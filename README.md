@@ -449,6 +449,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) - Read German public tenders and available evidence for your SovSales Radar profile via hosted Streamable HTTP with OAuth 2.1; free 30-day trial, then EUR 29.99 a month including VAT. `remote` `official`
 - [eSignatures](https://github.com/esignaturescom/mcp-server-esignatures) - Draft, review, and send contracts and templates. `Py` `local` `official`
 - [ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server) - Look up product pricing by barcode, ASIN, or URL. `TS` `local` `official`
+- [ZeroAi](https://github.com/shaodianzuo-code/zeroai-mcp) - Search the ZeroAi AI membership and CDK store, check stock, and get purchase links without placing orders. `TS` `local`
 
 ## Related lists
 
