@@ -395,7 +395,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Mermaid](https://github.com/hustcc/mcp-mermaid) - Generate Mermaid diagrams dynamically. `TS` `local`
 - [shadcn/ui](https://github.com/heilgar/shadcn-ui-mcp-server) - Browse and install shadcn/ui components. `TS` `local`
 - [SlideSpeak](https://github.com/SlideSpeak/slidespeak-mcp) - Create presentations and PowerPoint decks with AI. `Py` `local`
-- [Cape](https://cape.so) - Visual canvas for agents + humans to design together; written in Rust
+- [Cape](https://cape.so) - Design canvas for Claude, Cursor and Codex where agents and people edit the same project; the canvas is free on one Mac and Pro is USD 10 a month for syncing across machines. `Rust` `local` `official`
 
 ## AI, data and analytics
 
@@ -425,7 +425,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Spotify](https://github.com/varunneal/spotify-mcp) - Control playback and manage tracks, albums, and playlists. `Py` `local`
 - [VideoDB](https://github.com/video-db/agent-toolkit) - Edit video, run semantic search, and transcribe. `Py` `local/remote` `official`
 - [Magic Hour](https://github.com/magichourhq/magic-hour-mcp) - Generate and edit video, images, and audio via the Magic Hour API; generations spend credits, with paid plans from USD 19 a month. `Py` `remote` `official`
-- [MartLLM](https://github.com/AL-Global-Org/martllm) - Generate images, video, music, and speech from one market of providers, with each call quoted first at a hard maximum. `C#` `remote` `official`
+- [MartLLM](https://github.com/AL-Global-Org/martllm) - Generate images, video, music, and speech from one market of providers, with each call quoted first at a hard maximum; prepaid only, with credit from USD 5 and no free tier. `C#` `remote` `official`
 - [Godot](https://github.com/Coding-Solo/godot-mcp) - Launch, run, and debug the Godot game engine. `TS` `local`
 - [Unity](https://github.com/CoderGamester/mcp-unity) - Control and interact with the Unity editor. `C#` `local`
 - [OP.GG](https://github.com/opgginc/opgg-mcp) - Real-time gaming stats across popular titles. `TS` `local/remote` `official`

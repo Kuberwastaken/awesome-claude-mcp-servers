@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 215,
+  "count": 217,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2150,6 +2150,18 @@
       "source": "community"
     },
     {
+      "id": "cape",
+      "name": "Cape",
+      "url": "https://cape.so",
+      "description": "Design canvas for Claude, Cursor and Codex where agents and people edit the same project; the canvas is free on one Mac and Pro is USD 10 a month for syncing across machines.",
+      "category": "Design and creative",
+      "languages": [
+        "Rust"
+      ],
+      "runs": "local",
+      "source": "official"
+    },
+    {
       "id": "sequential-thinking",
       "name": "Sequential Thinking",
       "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
@@ -2383,6 +2395,18 @@
       "category": "Media and entertainment",
       "languages": [
         "Py"
+      ],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "martllm",
+      "name": "MartLLM",
+      "url": "https://github.com/AL-Global-Org/martllm",
+      "description": "Generate images, video, music, and speech from one market of providers, with each call quoted first at a hard maximum; prepaid only, with credit from USD 5 and no free tier.",
+      "category": "Media and entertainment",
+      "languages": [
+        "C#"
       ],
       "runs": "remote",
       "source": "official"
