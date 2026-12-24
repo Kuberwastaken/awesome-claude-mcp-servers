@@ -1219,7 +1219,7 @@
       "id": "all-ai-forms",
       "name": "ALL AI FORMS",
       "url": "https://allaiforms.com/developers/",
-      "description": "Search a free read-only catalog of business, legal, HR and compliance form listings with links to the official sources; some official forms offer a USD 4.99 fill from your answers, and it files nothing.",
+      "description": "Search a free read-only catalog of business, legal, HR and compliance form listings with links to the official sources; it does not fill or file anything, and paid forms and templates are sold on their site.",
       "category": "Files and document handling",
       "languages": [],
       "runs": "remote",
