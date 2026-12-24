@@ -384,6 +384,10 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Tucope](https://www.tucope.com/claude) - Personal and shared money: log expenses and income, split bills with friends, track debts, budgets and card statement imports; free plan with a daily allowance of changes, Pro is unlimited. `TS` `remote` `official`
 - [Alpaca](https://github.com/cesarvarela/alpaca-mcp) - Trade stocks and crypto through Alpaca APIs. `Py` `local`
 - [CoinCap](https://github.com/QuantGeekDev/coincap-mcp) - Real-time cryptocurrency market data, no API key. `TS` `local`
+- [FacturFlow EU E-Invoice](https://github.com/iix-ai/facturflow-einvoice-sdk) - Deterministic EN 16931 validator & generator for German ZUGFeRD 2.3, XRechnung 3.0, and French Factur-X with DATEV EXTF export. `Py` `local`
+- [AgentCost Guard](https://github.com/iix-ai/agentcost-guard) - Zero-dependency AI agent burn simulator, outbound secret-leak scanner, and USD budget circuit breaker for Claude Code / Cursor. `Py` `local`
+- [CRAShield](https://github.com/iix-ai/crashield) - Zero-dependency EU Cyber Resilience Act (CRA) CycloneDX 1.5 SBOM generator and live Google OSV.dev CVE scanner. `Py` `local`
+- [LaunchShield](https://github.com/iix-ai/launchshield-mcp) - 25-point deterministic website audit covering security headers, leaked secrets, payment policies, EU EAA, and /llms.txt GEO. `Py` `local`
 - [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Free crypto news wire ranked by market impact, with search, topic pages, a daily AI digest, and beta Bitcoin signals that give direction and confidence only. `remote` `official`
 
 ## Design and creative
