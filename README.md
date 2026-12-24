@@ -240,7 +240,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Bright Data](https://github.com/brightdata/brightdata-mcp) - Web unlocker, SERP, and scraping toolkit. `JS` `local/remote` `official`
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open-source, LLM-friendly crawler with a built-in MCP endpoint. `Py` `local`
 - [Oxylabs](https://github.com/oxylabs/oxylabs-mcp) - Scraping API with dynamic rendering and geo-targeting. `Py` `local/remote` `official`
-- [AI Fusion One](https://github.com/aifusionone/aifusionone-mcp) - Query 100+ open government, research, weather, finance, and reference data sources through a hosted Streamable HTTP endpoint (`https://theaiworldnetwork.com/mcp`) with free daily calls and prepaid credits. `remote` `official`
+- [AI Fusion One](https://theaiworldnetwork.com/) - Pay-per-call lookups across 366 tools for company filings, email and website checks, currency conversion and library holdings, each answer carrying its sources and limits; 3 free calls a day, then card packs from USD 10 or USDC on Base. `remote` `official`
 
 ## Databases and data warehouses
 
@@ -295,7 +295,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Unstructured](https://github.com/Unstructured-IO/UNS-MCP) - Build document parsing and ingestion workflows. `Py` `local/remote` `official`
 - [Cloudinary](https://github.com/cloudinary/mcp-servers) - Upload, transform, analyze, and organize media assets. `TS` `local/remote` `official`
 - [llm-context](https://github.com/cyberchitta/llm-context.py) - Share code and file context with LLMs via MCP or clipboard. `Py` `local`
-- [ALL AI FORMS](https://allaiforms.com/developers/) - Search 36,000+ fillable business, legal, HR, and compliance form templates and generate finished documents through a hosted Streamable HTTP endpoint (`https://allaiforms.com/mcp`). `remote` `official`
+- [ALL AI FORMS](https://allaiforms.com/developers/) - Search a free read-only catalog of business, legal, HR and compliance form listings with links to the official sources; some official forms offer a USD 4.99 fill from your answers, and it files nothing. `remote` `official`
 
 ## Cloud, infrastructure and devops
 
@@ -386,12 +386,12 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Tucope](https://www.tucope.com/claude) - Personal and shared money: log expenses and income, split bills with friends, track debts, budgets and card statement imports; free plan with a daily allowance of changes, Pro is unlimited. `TS` `remote` `official`
 - [Alpaca](https://github.com/cesarvarela/alpaca-mcp) - Trade stocks and crypto through Alpaca APIs. `Py` `local`
 - [CoinCap](https://github.com/QuantGeekDev/coincap-mcp) - Real-time cryptocurrency market data, no API key. `TS` `local`
-- [FacturFlow EU E-Invoice](https://github.com/iix-ai/facturflow-einvoice-sdk) - Deterministic EN 16931 validator & generator for German ZUGFeRD 2.3, XRechnung 3.0, and French Factur-X with DATEV EXTF export. `Py` `local`
+- [FacturFlow EU E-Invoice](https://github.com/iix-ai/facturflow-einvoice-sdk) - Deterministic EN 16931 validator and generator for German ZUGFeRD 2.3, XRechnung 3.0, and French Factur-X with DATEV EXTF export; the MCP server needs a paid FacturFlow API key, with a free three-file preview. `Py` `local`
 - [AgentCost Guard](https://github.com/iix-ai/agentcost-guard) - Zero-dependency AI agent burn simulator, outbound secret-leak scanner, and USD budget circuit breaker for Claude Code / Cursor. `Py` `local`
-- [CRAShield](https://github.com/iix-ai/crashield) - Zero-dependency EU Cyber Resilience Act (CRA) CycloneDX 1.5 SBOM generator and live Google OSV.dev CVE scanner. `Py` `local`
+- [CRAShield](https://github.com/iix-ai/crashield) - Zero-dependency EU Cyber Resilience Act (CRA) CycloneDX 1.5 SBOM generator and live Google OSV.dev CVE scanner; free, with CRA dossier packs from USD 79. `Py` `local`
 - [LaunchShield](https://github.com/iix-ai/launchshield-mcp) - 25-point deterministic website audit covering security headers, leaked secrets, payment policies, EU EAA, and /llms.txt GEO. `Py` `local`
 - [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Free crypto news wire ranked by market impact, with search, topic pages, a daily AI digest, and beta Bitcoin signals that give direction and confidence only. `remote` `official`
-- [All AI Data API](https://allai-api.allaihq.workers.dev) - Generate PDF and Word documents, invoices, quotes, and SEPA/NACHA payment files and run small-business calculators via hosted Streamable HTTP (`https://allai-api.allaihq.workers.dev/mcp`); 3 free trial calls a day, then prepaid credits or x402 USDC on Base. `remote` `official`
+- [All AI Data API](https://allaiforms.com/api-tools/) - Make invoice, quote and job-hazard PDFs, fill PDF forms, merge or split PDFs, turn CSV into Excel and run small-business calculators; 3 free trial calls a day, then one-time prepaid credits from USD 0.99, and free-trial output carries a PREVIEW banner. `remote` `official`
 
 ## Design and creative
 
