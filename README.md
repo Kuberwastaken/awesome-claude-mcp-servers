@@ -240,7 +240,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Bright Data](https://github.com/brightdata/brightdata-mcp) - Web unlocker, SERP, and scraping toolkit. `JS` `local/remote` `official`
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open-source, LLM-friendly crawler with a built-in MCP endpoint. `Py` `local`
 - [Oxylabs](https://github.com/oxylabs/oxylabs-mcp) - Scraping API with dynamic rendering and geo-targeting. `Py` `local/remote` `official`
-- [AI Fusion One](https://theaiworldnetwork.com/) - Pay-per-call lookups across 366 tools for company filings, email and website checks, currency conversion and library holdings, each answer carrying its sources and limits; 3 free calls a day, then card packs from USD 10 or USDC on Base. `remote` `official`
+- [AI Fusion One](https://theaiworldnetwork.com/) - Pay-per-call lookups across 366 tools for company filings, email and website checks, currency conversion and library holdings, each answer carrying its sources and limits; 3 free calls a day, then paid per call in USDC on Base mainnet under its terms. `remote` `official`
 
 ## Databases and data warehouses
 
