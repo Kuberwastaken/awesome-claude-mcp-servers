@@ -294,6 +294,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Unstructured](https://github.com/Unstructured-IO/UNS-MCP) - Build document parsing and ingestion workflows. `Py` `local/remote` `official`
 - [Cloudinary](https://github.com/cloudinary/mcp-servers) - Upload, transform, analyze, and organize media assets. `TS` `local/remote` `official`
 - [llm-context](https://github.com/cyberchitta/llm-context.py) - Share code and file context with LLMs via MCP or clipboard. `Py` `local`
+- [ALL AI FORMS](https://allaiforms.com/developers/) - Search 36,000+ fillable business, legal, HR, and compliance form templates and generate finished documents through a hosted Streamable HTTP endpoint (`https://allaiforms.com/mcp`). `remote` `official`
 
 ## Cloud, infrastructure and devops
 
