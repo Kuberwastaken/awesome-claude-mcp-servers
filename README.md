@@ -415,6 +415,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [ZenML](https://github.com/zenml-io/mcp-zenml) - Query MLOps and LLMOps pipelines in ZenML. `Py` `local` `official`
 - [Chronulus AI](https://github.com/ChronulusAI/chronulus-mcp) - Multimodal forecasting and prediction across arbitrary inputs. `Py` `local`
 - [ASOAPI](https://asoapi.dev/mcp) - Query App Store and Google Play top grossing and breakout charts, 1-star review pain points, and keyword intelligence across 8+ markets; works with or without an API key, with 100 free credits then packs from USD 12. `remote` `official`
+- [CorpusIQ](https://www.corpusiq.io/) - Query live business data across 40+ connected systems such as QuickBooks, Shopify, HubSpot and Google Analytics and get source-cited answers. `remote` `official`
 
 ## Maps and location
 
