@@ -339,6 +339,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Shodan](https://github.com/w0h1v/mcp-shodan) - Query Shodan network intelligence with structured output. `Py` `local`
 - [VirusTotal](https://github.com/w0h1v/mcp-virustotal) - Analyze files and URLs via the VirusTotal API. `Py` `local`
 - [1Password](https://github.com/goodwokdev/op-mcp) - Access the 1Password CLI to manage secrets and vaults. `Rust` `local`
+- [TxGuard](https://github.com/idioma/txguard) - Simulate unsigned EVM and Solana transactions, detect honeypot tokens and risky approvals, and check EIP-712 signatures before an agent signs. `JS` `remote`
 
 ## Communication
 
