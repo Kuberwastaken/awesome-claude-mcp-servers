@@ -445,6 +445,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [BioMCP](https://github.com/genomoncology/biomcp) - Biomedical research across PubMed and ClinicalTrials.gov. `Py` `local`
 - [PapersWithCode](https://github.com/hbg/mcp-paperswithcode) - Search research papers, conferences, and associated codebases. `Py` `local`
 - [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search foods, nutrition facts, and barcodes. `TS` `local`
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Query multilingual clinical guides, a medical knowledge graph, and evidence-based health calculators across 8 languages via zero-auth Streamable HTTP. `remote` `official`
 - [gget](https://github.com/longevity-genie/gget-mcp) - Bioinformatics and genomics toolkit wrapping the gget library. `Py` `local`
 
 ## Everything else
