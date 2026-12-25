@@ -432,6 +432,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [ElevenLabs](https://github.com/elevenlabs/elevenlabs-mcp) - Text-to-speech, voice cloning, and audio processing. `Py` `local/remote` `official`
 - [YouTube](https://github.com/anaisbetts/mcp-youtube) - Download YouTube subtitles and transcripts for analysis. `TS` `local`
 - [Spotify](https://github.com/varunneal/spotify-mcp) - Control playback and manage tracks, albums, and playlists. `Py` `local`
+- [Bump Tools](https://github.com/BumpIntoPresent/bump-tools-mcp) - Run 36 non-AI audio mastering, LUFS, cover art, stem prep, royalty audit, mix QC, DJ/stage rig, tuner, MIDI, and hardware DSP tools from tools.bump.fm over Streamable HTTP with a Bump.fm Artist Account. `remote` `official`
 - [VideoDB](https://github.com/video-db/agent-toolkit) - Edit video, run semantic search, and transcribe. `Py` `local/remote` `official`
 - [Magic Hour](https://github.com/magichourhq/magic-hour-mcp) - Generate and edit video, images, and audio via the Magic Hour API; generations spend credits, with paid plans from USD 19 a month. `Py` `remote` `official`
 - [MartLLM](https://github.com/AL-Global-Org/martllm) - Generate images, video, music, and speech from one market of providers, with each call quoted first at a hard maximum; prepaid only, with credit from USD 5 and no free tier. `C#` `remote` `official`
