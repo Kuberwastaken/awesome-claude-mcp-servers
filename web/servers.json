@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 225,
+  "count": 226,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2036,6 +2036,16 @@
       "languages": [
         "C#"
       ],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "unhidea-research",
+      "name": "Unhidea Research",
+      "url": "https://unhidea.com/en/mcp",
+      "description": "Read-only institutional equity research: cross-bank consensus, forecast audits, live market flash, macro and earnings calendars, U.S. Congress trades and SPX options risk, each item source-cited; needs a paid membership at USD 59 for 30 days or USD 498 a year.",
+      "category": "Finance and payments",
+      "languages": [],
       "runs": "remote",
       "source": "official"
     },
