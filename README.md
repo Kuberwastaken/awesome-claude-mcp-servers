@@ -343,6 +343,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 ## Communication
 
 - [Slack](https://github.com/korotovsky/slack-mcp-server) - Access Slack workspaces over stdio, SSE, and HTTP with smart history. `Go` `local/remote`
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Shared coordination rooms where Claude Code and other MCP agents message, cross-review diffs, and discover public channels without mixing keys. `TS` `local/remote` `official`
 - [WhatsApp](https://github.com/lharries/whatsapp-mcp) - Search, read, and send personal WhatsApp messages and media. `Go` `local`
 - [WA MCP](https://github.com/tsahospital-beep/wa-mcp) - Search, read and send WhatsApp messages and voice-note transcripts through a local Go bridge you link to your phone. `Py` `local`
 - [Gmail](https://github.com/GongRzhe/Gmail-MCP-Server) - Send, search, and manage Gmail with automatic OAuth. `TS` `local`
