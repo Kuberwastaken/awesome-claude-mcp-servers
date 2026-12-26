@@ -454,6 +454,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Home Assistant](https://github.com/voska/hass-mcp) - Control smart-home devices through Home Assistant. `Py` `local`
 - [Coreflux MQTT](https://github.com/CorefluxCommunity/Coreflux-MQTT-MCP-Server) - MQTT automation hub for interacting with IoT devices. `C#` `local`
 - [Congress](https://github.com/amurshak/congressMCP) - Query US legislative data from Congress.gov. `Py` `local`
+- [Leadsets](https://github.com/leadsets/leadsets-mcp) - Search and enrich B2B people and companies, verify work emails, and read public company and careers pages through the hosted Leadsets MCP server; needs a Leadsets API key, with a free plan and paid plans from USD 29 a month. `remote` `official`
 - [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) - Read German public tenders and available evidence for your SovSales Radar profile via hosted Streamable HTTP with OAuth 2.1; free 30-day trial, then EUR 29.99 a month including VAT. `remote` `official`
 - [eSignatures](https://github.com/esignaturescom/mcp-server-esignatures) - Draft, review, and send contracts and templates. `Py` `local` `official`
 - [ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server) - Look up product pricing by barcode, ASIN, or URL. `TS` `local` `official`
