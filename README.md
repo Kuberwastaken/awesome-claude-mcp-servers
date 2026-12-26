@@ -394,6 +394,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [CRAShield](https://github.com/iix-ai/crashield) - Zero-dependency EU Cyber Resilience Act (CRA) CycloneDX 1.5 SBOM generator and live Google OSV.dev CVE scanner; free, with CRA dossier packs from USD 79. `Py` `local`
 - [LaunchShield](https://github.com/iix-ai/launchshield-mcp) - 25-point deterministic website audit covering security headers, leaked secrets, payment policies, EU EAA, and /llms.txt GEO. `Py` `local`
 - [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Free crypto news wire ranked by market impact, with search, topic pages, a daily AI digest, and beta Bitcoin signals that give direction and confidence only. `remote` `official`
+- [SwapRail](https://github.com/idioma/swaprail) - Get DEX swap quotes and unsigned swap transactions across 10 EVM chains, with an optional pre-sign safety check before the user signs. `JS` `local/remote`
 - [All AI Data API](https://allaiforms.com/api-tools/) - Make invoice, quote and job-hazard PDFs, fill PDF forms, merge or split PDFs, turn CSV into Excel and run small-business calculators; 3 free trial calls a day, then one-time prepaid credits from USD 0.99, and free-trial output carries a PREVIEW banner. `remote` `official`
 
 ## Design and creative
