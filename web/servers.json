@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 226,
+  "count": 230,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1536,6 +1536,16 @@
       "source": "community"
     },
     {
+      "id": "clayton-cybersecurity",
+      "name": "Clayton Cybersecurity",
+      "url": "https://claytoncyber.com/mcp",
+      "description": "Zero-auth, read-only security and privacy diagnostics over Streamable HTTP: 116 tools for email, DNS, TLS, cloud and Kubernetes posture checks, CISA KEV lookups, passive OSINT, and data-broker opt-out kits that draft letters without sending them.",
+      "category": "Security",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "burp-suite",
       "name": "Burp Suite",
       "url": "https://github.com/PortSwigger/mcp-server",
@@ -1629,6 +1639,18 @@
         "Rust"
       ],
       "runs": "local",
+      "source": "community"
+    },
+    {
+      "id": "txguard",
+      "name": "TxGuard",
+      "url": "https://github.com/idioma/txguard",
+      "description": "Pre-sign Web3 safety checks for agents: simulate unsigned EVM and Solana transactions, test tokens for honeypot sell-backs, and check addresses, EIP-712 signatures and x402 payment requests, with 7 free verdicts and paid forensic reports from 0.01 USDC on Base.",
+      "category": "Security",
+      "languages": [
+        "JS"
+      ],
+      "runs": "remote",
       "source": "community"
     },
     {
@@ -2474,6 +2496,16 @@
       "source": "community"
     },
     {
+      "id": "bump-tools",
+      "name": "Bump Tools",
+      "url": "https://tools.bump.fm/mcp",
+      "description": "Run 36 deterministic audio tools for mastering, LUFS measurement, cover art, stem prep, royalty audits, mix QC, tuners and MIDI over Streamable HTTP; free with a Bump.fm artist profile, which supplies the key.",
+      "category": "Media and entertainment",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "videodb",
       "name": "VideoDB",
       "url": "https://github.com/video-db/agent-toolkit",
@@ -2664,6 +2696,16 @@
       ],
       "runs": "local",
       "source": "community"
+    },
+    {
+      "id": "leadsets",
+      "name": "Leadsets",
+      "url": "https://www.leadsets.ai/docs/mcp",
+      "description": "Search and enrich B2B people and companies, verify work emails and read public company and careers pages through a hosted server that needs a Leadsets API key; free tier of 1,000 enrichments and 100 search records, Solo USD 29 a month.",
+      "category": "Everything else",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
     },
     {
       "id": "sovsales-radar",
