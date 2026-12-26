@@ -1538,7 +1538,7 @@
     {
       "id": "clayton-cybersecurity",
       "name": "Clayton Cybersecurity",
-      "url": "https://claytoncyber.com/mcp",
+      "url": "https://claytoncyber.com/agents.md",
       "description": "Zero-auth, read-only security and privacy diagnostics over Streamable HTTP: 116 tools for email, DNS, TLS, cloud and Kubernetes posture checks, CISA KEV lookups, passive OSINT, and data-broker opt-out kits that draft letters without sending them.",
       "category": "Security",
       "languages": [],
