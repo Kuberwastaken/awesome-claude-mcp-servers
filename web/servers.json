@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 230,
+  "count": 231,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2164,6 +2164,18 @@
       "languages": [],
       "runs": "remote",
       "source": "official"
+    },
+    {
+      "id": "swaprail",
+      "name": "SwapRail",
+      "url": "https://github.com/idioma/swaprail",
+      "description": "Get DEX swap quotes and unsigned swap transactions across 10 EVM chains, with an optional pre-sign safety check before the user signs.",
+      "category": "Finance and payments",
+      "languages": [
+        "JS"
+      ],
+      "runs": "local/remote",
+      "source": "community"
     },
     {
       "id": "all-ai-data-api",
