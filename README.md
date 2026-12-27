@@ -450,6 +450,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [PapersWithCode](https://github.com/hbg/mcp-paperswithcode) - Search research papers, conferences, and associated codebases. `Py` `local`
 - [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search foods, nutrition facts, and barcodes. `TS` `local`
 - [gget](https://github.com/longevity-genie/gget-mcp) - Bioinformatics and genomics toolkit wrapping the gget library. `Py` `local`
+- [IPtorch Patent Search](https://iptorch.com/free-patent-search-connector) - Search US (1976+) and EP (1978+) mechanical patents, read full text, and look up patent families via free public remote MCP (`https://iptorch.com/mcp/open`, no API key). `remote` `official`
 
 ## Everything else
 
