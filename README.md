@@ -237,6 +237,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [DuckDuckGo](https://github.com/nickclyde/duckduckgo-mcp-server) - Web search and page fetch through DuckDuckGo, no API key. `Py` `local`
 - [SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng) - Query a self-hosted SearXNG metasearch instance. `Py` `local`
 - [Apify](https://github.com/apify/apify-mcp-server) - Run thousands of Apify Store scrapers and actors for web data. `TS` `local/remote` `official`
+- [DafTipul GTM & RAG Actors](https://github.com/omeir831/appify-gtm) - Collect store leads, enrich B2B domains, read ATS job posts, and convert PDFs or documentation pages to Markdown with RAG chunks. `remote`
 - [Bright Data](https://github.com/brightdata/brightdata-mcp) - Web unlocker, SERP, and scraping toolkit. `JS` `local/remote` `official`
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open-source, LLM-friendly crawler with a built-in MCP endpoint. `Py` `local`
 - [Oxylabs](https://github.com/oxylabs/oxylabs-mcp) - Scraping API with dynamic rendering and geo-targeting. `Py` `local/remote` `official`
