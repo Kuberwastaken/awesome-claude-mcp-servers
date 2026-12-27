@@ -2169,7 +2169,7 @@
       "id": "swaprail",
       "name": "SwapRail",
       "url": "https://github.com/idioma/swaprail",
-      "description": "Get DEX swap quotes and unsigned swap transactions across 10 EVM chains, with an optional pre-sign safety check before the user signs.",
+      "description": "Quote and build ready-to-sign, non-custodial token swaps across 10 EVM chains, with a 0.15% service fee carried inside the transaction and paid price and pre-sign safety checks settling in USDC on Base.",
       "category": "Finance and payments",
       "languages": [
         "JS"
