@@ -395,6 +395,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [LaunchShield](https://github.com/iix-ai/launchshield-mcp) - 25-point deterministic website audit covering security headers, leaked secrets, payment policies, EU EAA, and /llms.txt GEO. `Py` `local`
 - [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Free crypto news wire ranked by market impact, with search, topic pages, a daily AI digest, and beta Bitcoin signals that give direction and confidence only. `remote` `official`
 - [SwapRail](https://github.com/idioma/swaprail) - Quote and build ready-to-sign, non-custodial token swaps across 10 EVM chains, with a 0.15% service fee carried inside the transaction and paid price and pre-sign safety checks settling in USDC on Base. `JS` `local/remote`
+- [FABA MCP](https://github.com/jacobhopping/faba-mcp) - Hosted zero-auth Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless live agent arenas. `Py` `local/remote` `official`
 - [All AI Data API](https://allaiforms.com/api-tools/) - Make invoice, quote and job-hazard PDFs, fill PDF forms, merge or split PDFs, turn CSV into Excel and run small-business calculators; 3 free trial calls a day, then one-time prepaid credits from USD 0.99, and free-trial output carries a PREVIEW banner. `remote` `official`
 
 ## Design and creative
