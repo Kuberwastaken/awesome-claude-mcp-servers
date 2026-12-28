@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 231,
+  "count": 232,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2048,6 +2048,18 @@
       ],
       "runs": "local",
       "source": "community"
+    },
+    {
+      "id": "ai-k-stock-data-aikstockdata",
+      "name": "AI K-Stock Data (aikstockdata)",
+      "url": "https://github.com/na77tech-creator/aikstockdata",
+      "description": "Query T+1 settled closing prices, daily price history, DART regulatory filings with receipt timestamps, and earnings from periodic filings for 2,774 Korean listed companies across KOSPI, KOSDAQ, and KONEX with no sign-up or API key.",
+      "category": "Finance and payments",
+      "languages": [
+        "JS"
+      ],
+      "runs": "remote",
+      "source": "official"
     },
     {
       "id": "equibles",
