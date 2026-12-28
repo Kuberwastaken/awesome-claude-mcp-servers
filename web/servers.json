@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 232,
+  "count": 236,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -634,6 +634,16 @@
       ],
       "runs": "local/remote",
       "source": "official"
+    },
+    {
+      "id": "daftipul-gtm-rag-actors",
+      "name": "DafTipul GTM & RAG Actors",
+      "url": "https://github.com/omeir831/appify-gtm",
+      "description": "Collect store leads, enrich B2B domains, read ATS job posts, and convert PDFs or documentation pages to Markdown with RAG chunks, run as Apify Actors through Apify's hosted MCP server, which needs an Apify account with USD 5 of free usage a month then plans from USD 19.",
+      "category": "Web search and scraping",
+      "languages": [],
+      "runs": "remote",
+      "source": "community"
     },
     {
       "id": "bright-data",
@@ -2050,10 +2060,10 @@
       "source": "community"
     },
     {
-      "id": "ai-k-stock-data-aikstockdata",
-      "name": "AI K-Stock Data (aikstockdata)",
+      "id": "ai-k-stock-data",
+      "name": "AI K-Stock Data",
       "url": "https://github.com/na77tech-creator/aikstockdata",
-      "description": "Query T+1 settled closing prices, daily price history, DART regulatory filings with receipt timestamps, and earnings from periodic filings for 2,774 Korean listed companies across KOSPI, KOSDAQ, and KONEX with no sign-up or API key.",
+      "description": "Query T+1 settled closing prices, price history, DART regulatory filings with receipt timestamps, and disclosure-type price-impact statistics for 2,774 Korean listed companies, with no sign-up or API key and free for non-commercial use with attribution.",
       "category": "Finance and payments",
       "languages": [
         "JS"
@@ -2193,7 +2203,7 @@
       "id": "faba-mcp",
       "name": "FABA MCP",
       "url": "https://github.com/jacobhopping/faba-mcp",
-      "description": "Hosted zero-auth Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless live agent arenas.",
+      "description": "Hosted utility server for web, URL, DNS, TLS, contact-clean and rules checks plus verification and security previews, with six free tools and the rest paid from USD 0.001 in USDC on Base or prepaid Stripe credits.",
       "category": "Finance and payments",
       "languages": [
         "Py"
@@ -2674,6 +2684,16 @@
       "source": "community"
     },
     {
+      "id": "iptorch-patent-search",
+      "name": "IPtorch Patent Search",
+      "url": "https://iptorch.com/free-patent-search-connector",
+      "description": "Search US (1976+) and EP (1978+) mechanical patents, read full text, and look up patent families via free public remote MCP (`https://iptorch.com/mcp/open`, no API key).",
+      "category": "Science and research",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
       "id": "time",
       "name": "Time",
       "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
@@ -2775,6 +2795,18 @@
         "TS"
       ],
       "runs": "local",
+      "source": "official"
+    },
+    {
+      "id": "taro-s-tarot-card-data",
+      "name": "Taro's Tarot Card Data",
+      "url": "https://github.com/TaroSchenker/tarot-card-data",
+      "description": "Look up, filter, and draw all 78 tarot cards with upright and reversed meanings, keywords, and public-domain 1909 Rider-Waite-Smith card imagery over local stdio or hosted Streamable HTTP without an API key.",
+      "category": "Everything else",
+      "languages": [
+        "JS"
+      ],
+      "runs": "local/remote",
       "source": "official"
     }
   ]

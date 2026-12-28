@@ -237,7 +237,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [DuckDuckGo](https://github.com/nickclyde/duckduckgo-mcp-server) - Web search and page fetch through DuckDuckGo, no API key. `Py` `local`
 - [SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng) - Query a self-hosted SearXNG metasearch instance. `Py` `local`
 - [Apify](https://github.com/apify/apify-mcp-server) - Run thousands of Apify Store scrapers and actors for web data. `TS` `local/remote` `official`
-- [DafTipul GTM & RAG Actors](https://github.com/omeir831/appify-gtm) - Collect store leads, enrich B2B domains, read ATS job posts, and convert PDFs or documentation pages to Markdown with RAG chunks. `remote`
+- [DafTipul GTM & RAG Actors](https://github.com/omeir831/appify-gtm) - Collect store leads, enrich B2B domains, read ATS job posts, and convert PDFs or documentation pages to Markdown with RAG chunks, run as Apify Actors through Apify's hosted MCP server, which needs an Apify account with USD 5 of free usage a month then plans from USD 19. `remote`
 - [Bright Data](https://github.com/brightdata/brightdata-mcp) - Web unlocker, SERP, and scraping toolkit. `JS` `local/remote` `official`
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open-source, LLM-friendly crawler with a built-in MCP endpoint. `Py` `local`
 - [Oxylabs](https://github.com/oxylabs/oxylabs-mcp) - Scraping API with dynamic rendering and geo-targeting. `Py` `local/remote` `official`
@@ -385,7 +385,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Chargebee](https://github.com/chargebee/agentkit) - Connect agents to the Chargebee subscription-billing platform. `TS` `local` `official`
 - [CoinGecko](https://github.com/coingecko/coingecko-typescript) - Crypto price and market data across coins and exchanges. `TS` `local/remote` `official`
 - [Financial Datasets](https://github.com/financial-datasets/mcp-server) - Stock-market and fundamentals data built for agents. `Py` `local`
-- [AI K-Stock Data (aikstockdata)](https://github.com/na77tech-creator/aikstockdata) - Query T+1 settled closing prices, daily price history, DART regulatory filings with receipt timestamps, and earnings from periodic filings for 2,774 Korean listed companies across KOSPI, KOSDAQ, and KONEX with no sign-up or API key. `JS` `remote` `official`
+- [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - Query T+1 settled closing prices, price history, DART regulatory filings with receipt timestamps, and disclosure-type price-impact statistics for 2,774 Korean listed companies, with no sign-up or API key and free for non-commercial use with attribution. `JS` `remote` `official`
 - [Equibles](https://equibles.com/docs/mcp) - Company filings, fundamentals, earnings call transcripts, institutional holdings, insider trades, and options data; free tier of 100 requests a day with paid plans for more. `C#` `remote` `official`
 - [Unhidea Research](https://unhidea.com/en/mcp) - Read-only institutional equity research: cross-bank consensus, forecast audits, live market flash, macro and earnings calendars, U.S. Congress trades and SPX options risk, each item source-cited; needs a paid membership at USD 59 for 30 days or USD 498 a year. `remote` `official`
 - [Tucope](https://www.tucope.com/claude) - Personal and shared money: log expenses and income, split bills with friends, track debts, budgets and card statement imports; free plan with a daily allowance of changes, Pro is unlimited. `TS` `remote` `official`
@@ -397,7 +397,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [LaunchShield](https://github.com/iix-ai/launchshield-mcp) - 25-point deterministic website audit covering security headers, leaked secrets, payment policies, EU EAA, and /llms.txt GEO. `Py` `local`
 - [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) - Free crypto news wire ranked by market impact, with search, topic pages, a daily AI digest, and beta Bitcoin signals that give direction and confidence only. `remote` `official`
 - [SwapRail](https://github.com/idioma/swaprail) - Quote and build ready-to-sign, non-custodial token swaps across 10 EVM chains, with a 0.15% service fee carried inside the transaction and paid price and pre-sign safety checks settling in USDC on Base. `JS` `local/remote`
-- [FABA MCP](https://github.com/jacobhopping/faba-mcp) - Hosted zero-auth Streamable HTTP MCP server (https://fabair-agents.com/mcp) and Python CLI (uvx faba-mcp) for Base USDC x402 sub-cent utilities, verification APIs, 3 free daily trials (X-FABA-Trial: 1), and keyless live agent arenas. `Py` `local/remote` `official`
+- [FABA MCP](https://github.com/jacobhopping/faba-mcp) - Hosted utility server for web, URL, DNS, TLS, contact-clean and rules checks plus verification and security previews, with six free tools and the rest paid from USD 0.001 in USDC on Base or prepaid Stripe credits. `Py` `local/remote` `official`
 - [All AI Data API](https://allaiforms.com/api-tools/) - Make invoice, quote and job-hazard PDFs, fill PDF forms, merge or split PDFs, turn CSV into Excel and run small-business calculators; 3 free trial calls a day, then one-time prepaid credits from USD 0.99, and free-trial output carries a PREVIEW banner. `remote` `official`
 
 ## Design and creative
