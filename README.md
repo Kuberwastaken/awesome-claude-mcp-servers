@@ -379,6 +379,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 
 ## Finance and payments
 
+- [Shuka Price](https://github.com/xwdeshenghuo/shuka-price) - Compare AI subscription prices across Chinese market samples with source and check-date notes. `JS` `local/remote`
 - [Stripe](https://github.com/stripe/ai) - Manage payments, billing, and customers via the Stripe API. `TS` `local/remote` `official`
 - [PayPal](https://github.com/paypal/agent-toolkit) - Handle invoices, payments, disputes, and subscriptions. `TS` `local/remote` `official`
 - [Xero](https://github.com/XeroAPI/xero-mcp-server) - Manage invoices, contacts, and accounting data. `TS` `local` `official`
