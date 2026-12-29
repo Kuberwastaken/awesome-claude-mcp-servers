@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 237,
+  "count": 240,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1806,6 +1806,30 @@
       "source": "official"
     },
     {
+      "id": "seedtopic",
+      "name": "SeedTopic",
+      "url": "https://github.com/Pocketaigc/seedtopic-mcp",
+      "description": "Pre-check Reddit drafts against subreddit removal rules, with deletion-risk advisories and logged-out visibility checks, as a zero-dependency Python server with an offline demo.",
+      "category": "Communication",
+      "languages": [
+        "Py"
+      ],
+      "runs": "local",
+      "source": "official"
+    },
+    {
+      "id": "usps-mail-mcp",
+      "name": "USPS Mail MCP",
+      "url": "https://github.com/FlicLabs/usps-mail-mcp",
+      "description": "Get free USPS quotes and PDF proofs, then mail First-Class letters, handwritten letters, Certified Mail, postcards and EDDM drops by paying with Stripe or USDC on Base.",
+      "category": "Communication",
+      "languages": [
+        "JS"
+      ],
+      "runs": "remote",
+      "source": "community"
+    },
+    {
       "id": "notion",
       "name": "Notion",
       "url": "https://github.com/makenotion/notion-mcp-server",
@@ -2624,6 +2648,18 @@
       "source": "official"
     },
     {
+      "id": "vodka-gta-mcp",
+      "name": "Vodka GTA MCP",
+      "url": "https://github.com/lpm-ai/vodkagta-mcp",
+      "description": "Local read-only server for GTA 6 PC hardware checks, 36 GPU guides, stutter troubleshooting and frame-time analysis, with no account, API key or telemetry.",
+      "category": "Media and entertainment",
+      "languages": [
+        "JS"
+      ],
+      "runs": "local",
+      "source": "community"
+    },
+    {
       "id": "arxiv",
       "name": "ArXiv",
       "url": "https://github.com/blazickjp/arxiv-mcp-server",
@@ -2757,7 +2793,7 @@
       "id": "airscale",
       "name": "Airscale",
       "url": "https://docs.airscale.io/mcp/airscale-mcp-server",
-      "description": "Search and enrich B2B companies and people, find verified work emails and phone numbers through waterfall enrichment across 30+ data providers, and run AI lead research; 14-day free trial, then paid plans from USD 49 a month.",
+      "description": "Search and enrich B2B companies and people, find verified work emails and phone numbers through waterfall enrichment across 30+ data providers, and run AI lead research; paid plans from USD 49 a month for 4,000 credits.",
       "category": "Everything else",
       "languages": [],
       "runs": "remote",

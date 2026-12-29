@@ -357,6 +357,8 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Bluesky](https://github.com/laulauland/bluesky-context-server) - Query and search Bluesky feeds and posts over the AT Protocol. `TS` `local`
 - [Intercom](https://github.com/intercom/intercom-mcp-server) - Search Intercom conversations and contacts; needs an Intercom seat from USD 29 a seat a month. `TS` `remote` `official`
 - [Peeve](https://docs.peeve.ai/mcp/overview) - Work in Peeve, an AI customer support agent that replaces your help desk or syncs with Zendesk, Freshdesk or Intercom, to read the inbox, reply to customers, hand off, and decide Stripe refunds; MCP access is included on paid plans from USD 40 a month and the 14-day trial. `remote` `official`
+- [SeedTopic](https://github.com/Pocketaigc/seedtopic-mcp) - Pre-check Reddit drafts against subreddit removal rules, with deletion-risk advisories and logged-out visibility checks, as a zero-dependency Python server with an offline demo. `Py` `local` `official`
+- [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp) - Get free USPS quotes and PDF proofs, then mail First-Class letters, handwritten letters, Certified Mail, postcards and EDDM drops by paying with Stripe or USDC on Base. `JS` `remote`
 
 ## Productivity and project management
 
@@ -445,7 +447,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Godot](https://github.com/Coding-Solo/godot-mcp) - Launch, run, and debug the Godot game engine. `TS` `local`
 - [Unity](https://github.com/CoderGamester/mcp-unity) - Control and interact with the Unity editor. `C#` `local`
 - [OP.GG](https://github.com/opgginc/opgg-mcp) - Real-time gaming stats across popular titles. `TS` `local/remote` `official`
-- [Vodka GTA MCP](https://github.com/lpm-ai/vodkagta-mcp) - Local read-only MCP server for VODKA GTA 6 PC hardware checks, GPU guides, stutter troubleshooting, and frame-time analysis ([guide](https://vodkagta.com/tools/mcp-server)). `JS` `local`
+- [Vodka GTA MCP](https://github.com/lpm-ai/vodkagta-mcp) - Local read-only server for GTA 6 PC hardware checks, 36 GPU guides, stutter troubleshooting and frame-time analysis, with no account, API key or telemetry. `JS` `local`
 
 ## Science and research
 
@@ -463,7 +465,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [Home Assistant](https://github.com/voska/hass-mcp) - Control smart-home devices through Home Assistant. `Py` `local`
 - [Coreflux MQTT](https://github.com/CorefluxCommunity/Coreflux-MQTT-MCP-Server) - MQTT automation hub for interacting with IoT devices. `C#` `local`
 - [Congress](https://github.com/amurshak/congressMCP) - Query US legislative data from Congress.gov. `Py` `local`
-- [Airscale](https://docs.airscale.io/mcp/airscale-mcp-server) - Search and enrich B2B companies and people, find verified work emails and phone numbers through waterfall enrichment across 30+ data providers, and run AI lead research; 14-day free trial, then paid plans from USD 49 a month. `remote` `official`
+- [Airscale](https://docs.airscale.io/mcp/airscale-mcp-server) - Search and enrich B2B companies and people, find verified work emails and phone numbers through waterfall enrichment across 30+ data providers, and run AI lead research; paid plans from USD 49 a month for 4,000 credits. `remote` `official`
 - [Leadsets](https://www.leadsets.ai/docs/mcp) - Search and enrich B2B people and companies, verify work emails and read public company and careers pages through a hosted server that needs a Leadsets API key; free tier of 1,000 enrichments and 100 search records, Solo USD 29 a month. `remote` `official`
 - [SovSales Radar](https://sovereignsalesswarm.de/verbinden/) - Read German public tenders and available evidence for your SovSales Radar profile via hosted Streamable HTTP with OAuth 2.1; free 30-day trial, then EUR 29.99 a month including VAT. `remote` `official`
 - [eSignatures](https://github.com/esignaturescom/mcp-server-esignatures) - Draft, review, and send contracts and templates. `Py` `local` `official`
