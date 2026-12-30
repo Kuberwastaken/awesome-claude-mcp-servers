@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 240,
+  "count": 241,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -1411,6 +1411,18 @@
       "category": "Cloud, infrastructure and devops",
       "languages": [],
       "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "motsell-vps-catalog",
+      "name": "MOTSELL VPS Catalog",
+      "url": "https://github.com/motsell/vps-catalog-mcp",
+      "description": "Query public MOTSELL VPS plans via the read-only find_vps_plans tool (Go SDK v1.7.0) by CPU, RAM, disk, plan code, and term with no API key or location filter.",
+      "category": "Cloud, infrastructure and devops",
+      "languages": [
+        "Go"
+      ],
+      "runs": "local",
       "source": "official"
     },
     {
