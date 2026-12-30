@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 240,
+  "count": 241,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2240,6 +2240,16 @@
       "name": "All AI Data API",
       "url": "https://allaiforms.com/api-tools/",
       "description": "Make invoice, quote and job-hazard PDFs, fill PDF forms, merge or split PDFs, turn CSV into Excel and run small-business calculators; 3 free trial calls a day, then one-time prepaid credits from USD 0.99, and free-trial output carries a PREVIEW banner.",
+      "category": "Finance and payments",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "wimm",
+      "name": "WIMM",
+      "url": "https://wimm.my/docs/mcp/",
+      "description": "Track multi-currency accounts, parse PDF and CSV bank statements, manage budgets and sync Bybit, Binance and OKX balances across 43 tools, 25 of which change data and need explicit confirmation; the free plan includes MCP access with 3 accounts, Pro is USD 5.99 a month.",
       "category": "Finance and payments",
       "languages": [],
       "runs": "remote",
