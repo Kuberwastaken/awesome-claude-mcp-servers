@@ -401,6 +401,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [SwapRail](https://github.com/idioma/swaprail) - Quote and build ready-to-sign, non-custodial token swaps across 10 EVM chains, with a 0.15% service fee carried inside the transaction and paid price and pre-sign safety checks settling in USDC on Base. `JS` `local/remote`
 - [FABA MCP](https://github.com/jacobhopping/faba-mcp) - Hosted utility server for web, URL, DNS, TLS, contact-clean and rules checks plus verification and security previews, with six free tools and the rest paid from USD 0.001 in USDC on Base or prepaid Stripe credits. `Py` `local/remote` `official`
 - [All AI Data API](https://allaiforms.com/api-tools/) - Make invoice, quote and job-hazard PDFs, fill PDF forms, merge or split PDFs, turn CSV into Excel and run small-business calculators; 3 free trial calls a day, then one-time prepaid credits from USD 0.99, and free-trial output carries a PREVIEW banner. `remote` `official`
+- [WIMM (wimm.my)](https://wimm.my/docs/mcp/) - Track multi-currency accounts across 50+ currencies, parse PDF and CSV bank statements, manage budgets, and sync Bybit, Binance, and OKX balances via OAuth 2.1. `remote` `official`
 
 ## Design and creative
 
