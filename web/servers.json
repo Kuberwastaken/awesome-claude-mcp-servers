@@ -206,7 +206,7 @@
     {
       "id": "soloknuckle",
       "name": "Soloknuckle",
-      "url": "https://github.com/z99wE/soloknuckle",
+      "url": "https://github.com/soch-ship-it/soloknuckle",
       "description": "Scan AI agent changes for secrets and dangerous commands before they ship.",
       "category": "Developer tools and version control",
       "languages": [

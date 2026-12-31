@@ -195,7 +195,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 
 - [GitHub](https://github.com/github/github-mcp-server) - Manage repositories, issues, pull requests, code search, and Actions. `Go` `local/remote` `official`
 - [Git](https://github.com/modelcontextprotocol/servers/tree/main/src/git) - Read, search, and manipulate local Git repositories. `Py` `local` `reference`
-- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Scan AI agent changes for secrets and dangerous commands before they ship. `TS` `local`
+- [Soloknuckle](https://github.com/soch-ship-it/soloknuckle) - Scan AI agent changes for secrets and dangerous commands before they ship. `TS` `local`
 - [Serena](https://github.com/oraios/serena) - Symbol-level code retrieval and editing powered by language servers. `Py` `local`
 - [Context7](https://github.com/upstash/context7) - Inject up-to-date, version-specific library documentation into prompts. `TS` `local/remote` `official`
 - [ContextStream](https://github.com/contextstream/mcp-server) - Shared project context for AI coding agents with code search plus decisions, lessons, and plans; free account with monthly credits. `Rust` `remote` `official`
