@@ -277,6 +277,7 @@ Betreibe und verwalte viele Server hinter einem einzigen Endpunkt — Routing, A
 - [Apple Notes](https://github.com/sirmews/apple-notes-mcp) - Liest aus der lokalen Apple-Notes-Datenbank unter macOS. `Py` `local`
 - [Logseq](https://github.com/apw124/logseq-mcp) - Interagiert mit einem Logseq-Wissensgraphen. `Py` `local`
 - [Graphlit](https://github.com/graphlit/graphlit-mcp-server) - Nimmt Inhalte aus Slack, Gmail und dem Web in eine durchsuchbare Wissensdatenbank auf. `TS` `local/remote` `official`
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Selbst gehosteter Code-Index und Agenten-Gedächtnis für mehrere Agenten, bei dem gespeicherte Lektionen mit den Definitionen verknüpft sind, die sie nennen, und markiert werden, wenn sich dieser Code ändert. `Py` `local/remote` `official`
 
 ## Dateien und Dokumentenverarbeitung
 
