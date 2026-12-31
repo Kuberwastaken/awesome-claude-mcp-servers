@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 241,
+  "count": 242,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2250,6 +2250,16 @@
       "name": "WIMM",
       "url": "https://wimm.my/docs/mcp/",
       "description": "Track multi-currency accounts, parse PDF and CSV bank statements, manage budgets and sync Bybit, Binance and OKX balances across 43 tools, 25 of which change data and need explicit confirmation; the free plan includes MCP access with 3 accounts, Pro is USD 5.99 a month.",
+      "category": "Finance and payments",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "chargebackdesk",
+      "name": "ChargebackDesk",
+      "url": "https://thechargebackdesk.com/assistants/mcp",
+      "description": "Read the disputes and chargebacks on your own Stripe account, save your answers and stop or review responses before the deadline; no tool sends anything to Stripe, and the fee is 15% of what you recover on disputes they file, only if you win and never more than USD 250.",
       "category": "Finance and payments",
       "languages": [],
       "runs": "remote",
