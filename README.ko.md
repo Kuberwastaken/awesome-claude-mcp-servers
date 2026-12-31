@@ -277,6 +277,7 @@ MCP는 모델에 실제 권한을 부여합니다. 모든 서버를 자격 증�
 - [Apple Notes](https://github.com/sirmews/apple-notes-mcp) - macOS의 로컬 Apple Notes 데이터베이스에서 읽습니다. `Py` `local`
 - [Logseq](https://github.com/apw124/logseq-mcp) - Logseq 지식 그래프와 상호작용합니다. `Py` `local`
 - [Graphlit](https://github.com/graphlit/graphlit-mcp-server) - Slack, Gmail, 웹 콘텐츠를 검색 가능한 지식 베이스로 수집합니다. `TS` `local/remote` `official`
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - 여러 에이전트가 함께 쓰는 셀프 호스팅 코드 인덱스이자 에이전트 메모리로, 저장한 교훈을 그 교훈이 가리키는 정의에 연결하고 해당 코드가 바뀌면 표시합니다. `Py` `local/remote` `official`
 
 ## 파일과 문서 처리
 
