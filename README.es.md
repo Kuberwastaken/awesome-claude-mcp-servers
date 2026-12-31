@@ -277,6 +277,7 @@ Ejecuta y gestiona muchos servidores detrás de un solo endpoint — enrutamient
 - [Apple Notes](https://github.com/sirmews/apple-notes-mcp) - Lee desde la base de datos local de Apple Notes en macOS. `Py` `local`
 - [Logseq](https://github.com/apw124/logseq-mcp) - Interactúa con un grafo de conocimiento de Logseq. `Py` `local`
 - [Graphlit](https://github.com/graphlit/graphlit-mcp-server) - Ingiere contenido de Slack, Gmail y la web en una base de conocimiento con búsqueda. `TS` `local/remote` `official`
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Índice de código y memoria de agentes autoalojados que comparten varios agentes; las lecciones guardadas quedan enlazadas a las definiciones que nombran y se marcan cuando ese código cambia. `Py` `local/remote` `official`
 
 ## Archivos y manejo de documentos
 
