@@ -277,6 +277,7 @@ Exécutez et gérez de nombreux serveurs derrière un seul point de terminaison 
 - [Apple Notes](https://github.com/sirmews/apple-notes-mcp) - Lit la base de données locale d'Apple Notes sur macOS. `Py` `local`
 - [Logseq](https://github.com/apw124/logseq-mcp) - Interagit avec un graphe de connaissances Logseq. `Py` `local`
 - [Graphlit](https://github.com/graphlit/graphlit-mcp-server) - Ingère du contenu Slack, Gmail et web dans une base de connaissances consultable. `TS` `local/remote` `official`
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Index de code et mémoire d'agent auto-hébergés et partagés par plusieurs agents, où chaque leçon enregistrée est liée aux définitions qu'elle cite et signalée quand ce code change. `Py` `local/remote` `official`
 
 ## Fichiers et gestion de documents
 
