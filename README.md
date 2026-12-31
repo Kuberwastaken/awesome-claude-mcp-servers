@@ -436,6 +436,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [AccuWeather](https://github.com/TimLukaHorstmann/mcp-weather) - Weather forecasts via the AccuWeather API. `TS` `local`
 - [Globalping](https://github.com/jsdelivr/globalping-mcp-server) - Run ping, traceroute, and DNS probes from global locations. `TS` `local` `official`
 - [No Stairs Please](https://nostairsplease.com/mcp) - Search 4,300+ under-400-capacity North American live music venues, room capacities, and tour routing; booking contacts and payout terms need a free account or All Access pass. `TS` `remote` `official`
+- [Shelf Travel](https://github.com/CYSCYS14/seoulshelf-mcp) - Plans day-by-day trips in Korea and 21 other countries with estimated costs, travel times, booking links, and duty-free rules. `remote` `official`
 
 ## Media and entertainment
 
