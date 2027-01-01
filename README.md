@@ -441,6 +441,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 
 - [ElevenLabs](https://github.com/elevenlabs/elevenlabs-mcp) - Text-to-speech, voice cloning, and audio processing. `Py` `local/remote` `official`
 - [YouTube](https://github.com/anaisbetts/mcp-youtube) - Download YouTube subtitles and transcripts for analysis. `TS` `local`
+- [AlphaOSINT YouTube Transcripts](https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts) - Fetches timestamped transcripts and metadata for YouTube videos and Shorts from a hosted Apify endpoint. `Py` `remote`
 - [Spotify](https://github.com/varunneal/spotify-mcp) - Control playback and manage tracks, albums, and playlists. `Py` `local`
 - [Bump Tools](https://tools.bump.fm/mcp) - Run 36 deterministic audio tools for mastering, LUFS measurement, cover art, stem prep, royalty audits, mix QC, tuners and MIDI over Streamable HTTP; free with a Bump.fm artist profile, which supplies the key. `remote` `official`
 - [VideoDB](https://github.com/video-db/agent-toolkit) - Edit video, run semantic search, and transcribe. `Py` `local/remote` `official`
