@@ -1,6 +1,6 @@
 {
   "generated": "from README.md by scripts/build-data.mjs",
-  "count": 242,
+  "count": 243,
   "categories": [
     "Aggregators and gateways",
     "Developer tools and version control",
@@ -2260,6 +2260,16 @@
       "name": "ChargebackDesk",
       "url": "https://thechargebackdesk.com/assistants/mcp",
       "description": "Read the disputes and chargebacks on your own Stripe account, save your answers and stop or review responses before the deadline; no tool sends anything to Stripe, and the fee is 15% of what you recover on disputes they file, only if you win and never more than USD 250.",
+      "category": "Finance and payments",
+      "languages": [],
+      "runs": "remote",
+      "source": "official"
+    },
+    {
+      "id": "noidesim-esim",
+      "name": "NoIDeSim eSIM",
+      "url": "https://www.noidesim.com/api-docs-for-ai",
+      "description": "Search travel eSIM data plans for 180+ countries and buy one with no account, email or ID, paid in crypto or Telegram Stars, with the plan and price confirmed before an order is placed.",
       "category": "Finance and payments",
       "languages": [],
       "runs": "remote",
