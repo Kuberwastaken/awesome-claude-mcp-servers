@@ -403,6 +403,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [All AI Data API](https://allaiforms.com/api-tools/) - Make invoice, quote and job-hazard PDFs, fill PDF forms, merge or split PDFs, turn CSV into Excel and run small-business calculators; 3 free trial calls a day, then one-time prepaid credits from USD 0.99, and free-trial output carries a PREVIEW banner. `remote` `official`
 - [WIMM](https://wimm.my/docs/mcp/) - Track multi-currency accounts, parse PDF and CSV bank statements, manage budgets and sync Bybit, Binance and OKX balances across 43 tools, 25 of which change data and need explicit confirmation; the free plan includes MCP access with 3 accounts, Pro is USD 5.99 a month. `remote` `official`
 - [ChargebackDesk](https://thechargebackdesk.com/assistants/mcp) - Read the disputes and chargebacks on your own Stripe account, save your answers and stop or review responses before the deadline; no tool sends anything to Stripe, and the fee is 15% of what you recover on disputes they file, only if you win and never more than USD 250. `remote` `official`
+- [NoIDeSim eSIM](https://www.noidesim.com/api-docs-for-ai) - Search and buy travel eSIM data plans for 180+ countries without ID, paid in crypto. `remote` `official`
 
 ## Design and creative
 
