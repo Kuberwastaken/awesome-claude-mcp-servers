@@ -474,6 +474,7 @@ Run and manage many servers behind one endpoint — routing, auth, tool filterin
 - [eSignatures](https://github.com/esignaturescom/mcp-server-esignatures) - Draft, review, and send contracts and templates. `Py` `local` `official`
 - [ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server) - Look up product pricing by barcode, ASIN, or URL. `TS` `local` `official`
 - [Taro's Tarot Card Data](https://github.com/TaroSchenker/tarot-card-data) - Look up, filter, and draw all 78 tarot cards with upright and reversed meanings, keywords, and public-domain 1909 Rider-Waite-Smith card imagery over local stdio or hosted Streamable HTTP without an API key. `JS` `local/remote` `official`
+- [iShine B2B MCP](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) - Reads a device maker's product specs, MOQ, certifications, order terms and return policy so a buyer can check a factory before ordering. `TS` `remote` `official`
 
 ## Related lists
 
